@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>게시판</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<header class="top">
+  <h1 id="schoolTitle"></h1>
+</header>
+
+<main class="container">
+
+  <form id="postForm" class="post-box">
+    <input id="content" placeholder="무슨 생각해?" required>
+    <button>게시</button>
+  </form>
+
+  <div id="posts"></div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+<header class="topbar">
+  <button class="back-btn" onclick="history.back()">←</button>
+  <div class="logo" onclick="location.href='index.html'">SchoolTalk</div>
+</header>
+
+</html>
